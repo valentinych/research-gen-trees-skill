@@ -1,0 +1,4 @@
+interface:
+  display_name: "Генеалогия по источникам"
+  short_description: "Проверка родства, источников и импортов"
+  default_prompt: "Используй $genealogy-evidence-research для проверки этой ветви и покажи основания каждой новой связи."
