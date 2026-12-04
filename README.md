@@ -6,6 +6,7 @@ A portable Agent Skill for Codex and Claude Code. Research family branches, dist
 
 - A workflow for conflicting records, source independence, uncertain dates, unindexed scans and DNA leads.
 - Practical guides for GEDCOM, church and household registers, cemetery photos, archive requests, interviews and multi-session research.
+- [Žnivo MCP](skills/genealogy-evidence-research/references/zhnivo-mcp.md) setup with a runtime-provided key, and a [cemetery photo OCR workflow](skills/genealogy-evidence-research/references/cemetery-ocr.md) for inscriptions, multiple angles and spreadsheet verification.
 - Case-register and report templates, plus local tools for auditing citations, checking GEDCOM, reviewing CSV imports and inspecting scan batches.
 - Offline tests with fictional records.
 

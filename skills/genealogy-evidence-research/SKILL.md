@@ -7,7 +7,7 @@ description: >-
   imports. Подходит для генеалогии, метрических книг, ПХК, кладбищ и сверки GEDCOM.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Genealogy evidence research
@@ -35,7 +35,9 @@ Research people, events and family links with traceable sources. Reply in the us
 | --- | --- |
 | Evaluate identity, status, kinship, conflicts or DNA leads | [Evidence and identity](references/evidence-and-identity.md) |
 | Locate archives, identify historical places or read register scans | [Archives and historical places](references/archives-and-places.md) |
+| Connect Žnivo MCP or search its person index, OCR collections, archive registry or nobility lists | [Žnivo MCP](references/zhnivo-mcp.md) |
 | Transcribe metrical or household registers, reconcile monuments or update a sheet | [Imports and verification](references/imports-and-verification.md) |
+| Read a difficult monument inscription or index a cemetery photo batch | [Cemetery photo OCR](references/cemetery-ocr.md) |
 | Compare GEDCOM exports, preserve citations or export a tree | [GEDCOM and exports](references/gedcom-and-exports.md) |
 | Resume a case, prioritize source checks, interview relatives or write an archive request | [Search and continuation](references/search-and-continuation.md) |
 | Run a local audit, assemble a longer report or improve a recurring process | [Case files and quality checks](references/case-files-and-quality.md) |
