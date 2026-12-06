@@ -7,6 +7,7 @@ A portable Agent Skill for Codex and Claude Code. Research family branches, dist
 - A workflow for conflicting records, source independence, uncertain dates, unindexed scans and DNA leads.
 - Practical guides for GEDCOM, church and household registers, cemetery photos, archive requests, interviews and multi-session research.
 - [Žnivo MCP](skills/genealogy-evidence-research/references/zhnivo-mcp.md) setup with a runtime-provided key, and a [cemetery photo OCR workflow](skills/genealogy-evidence-research/references/cemetery-ocr.md) for inscriptions, multiple angles and spreadsheet verification.
+- [Archival OCR and proofreading](skills/genealogy-evidence-research/references/archival-ocr.md) for metrical books, household registers and mixed forms. Covers Kavun and Agrest when available, independent readings, scan verification and follow-up searches.
 - Case-register and report templates, plus local tools for auditing citations, checking GEDCOM, reviewing CSV imports and inspecting scan batches.
 - Offline tests with fictional records.
 
@@ -57,5 +58,6 @@ The skill integrates and adapts these approaches:
 | [Julius Brussee · Caveman](https://github.com/JuliusBrussee/caveman) | Concise updates that preserve technical details and expand when clarity requires it. |
 | [forrestchang · Karpathy Guidelines](https://github.com/forrestchang/andrej-karpathy-skills) | Explicit assumptions, simple workflows, narrow edits and verifiable outcomes. |
 | [Matt Pocock · Skills](https://github.com/mattpocock/skills) | Primary-source research, domain vocabulary, end-to-end verification, repeatable diagnosis, handoff and questionnaires. |
+| [Žnivo · Indexing metrical books with AI](https://zhnivo.com/be/guides/jak-indeksavac-metryki-z-dapamohaj-shi/) | Model selection, independent readings and checking names, places and dates on the original scan. |
 
 Code and instructions are distributed under [MIT](LICENSE). The copied materials from Denis Shiryaev retain their upstream notice. They include the case and report files under `assets/` and the scripts under `scripts/` other than the cemetery CSV checker.
