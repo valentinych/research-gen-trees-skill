@@ -4,6 +4,8 @@ Use the [FamilySearch GEDCOM specifications](https://gedcom.io/specs/) for the t
 
 ## Compare two exports
 
+For a continuing case, use the [saved-tree workflow](search-and-continuation.md#продолжение-по-сохранённому-дереву) to determine whether a comparison is needed. When the request concerns a branch, extract that branch and the people needed to resolve its connections. A full export comparison is appropriate when the requested results cover the whole tree.
+
 1. Preserve both originals and identify their export versions by reading their headers. Treat each file as a separate graph. Resolve its cross-references within that file.
 2. Match records between files by a unique durable identifier only when the exporter preserves it. Verify uniqueness and compare a sample of unchanged people. Otherwise match using a discriminating combination of names, dates, places and relatives. An xref such as `@I42@` can be reused or renumbered across exports. Hold ambiguous matches for review.
 3. Compare events and relationships for matched people. Show added records, changed values, added or changed edges and ambiguous mappings. Record people missing from the new export as differences. Apply authorized removals only after confirming the change was intended.

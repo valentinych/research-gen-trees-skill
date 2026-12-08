@@ -7,7 +7,7 @@ description: >-
   imports. Подходит для генеалогии, метрических книг, ПХК, кладбищ и сверки GEDCOM.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Genealogy evidence research
@@ -17,7 +17,7 @@ Research people, events and family links with traceable sources. Reply in the us
 ## Work from a verifiable question
 
 1. **Set the scope.** Identify the unresolved link, the last reliable event and the evidence that would distinguish candidates. For an import, identify the input, target and expected changes. State assumptions that matter. Resolve routine choices from the materials and ask only for information you cannot obtain that would materially change the result.
-2. **Resume from evidence.** Read the relevant part of the current tree, notes and search coverage. For a sustained case, reuse the existing register and queue. Check one worthwhile source or batch at a time. If access needs the user, record the exact blocker and continue with available routes.
+2. **Resume the existing case.** Start with its saved tree version, relevant register entries, user corrections and search coverage. Load only the people, relationships and sources needed for the current question. Reuse an unchanged GEDCOM's saved index or case records. For a changed export, compare affected records and update that part of the case. Follow [Search and continuation](references/search-and-continuation.md#продолжение-по-сохранённому-дереву). If access needs the user, record the exact blocker and continue with available routes.
 3. **Follow the record.** Use indexes, trees, memories, OCR and shared DNA segments as leads. Compare with records closest to the event where possible. Record what you actually accessed and its locator. Count a scan, its index and a derivative tree as one chain unless the tree also cites independent evidence.
 4. **Evaluate identity and each link.** Compare dates, places, relatives and contradictions before merging. Preserve competing candidates and separate family branches while a connecting link is unresolved. Record the support and limitations of each parent, spouse or other relationship separately. Keep transcriptions, approximations and inferences traceable to their sources.
 5. **Make the smallest authorized change.** Before writing, use a small checked example to exercise the part of the workflow most likely to fail. Preserve originals, source references and unrelated rows. Check the target. Read back the result. Reapplying identical input should preserve the outcome.
