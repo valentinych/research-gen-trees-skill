@@ -112,7 +112,7 @@ class VisibleText(html.parser.HTMLParser):
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Собирает читаемую PDF-версию отчёта из HTML (SKILL.md, шаг 12)."
+        description="Собирает читаемую PDF-версию отчёта из HTML (см. references/case-files-and-quality.md)."
     )
     parser.add_argument("--html", required=True, help="HTML-файл отчёта (обычно <дело>/report.html)")
     parser.add_argument("--out", help="Путь к PDF; по умолчанию рядом с HTML")
@@ -300,7 +300,7 @@ def main() -> int:
     print(f"PDF собран: {out_path} (страниц: {count_pages(out_path)}, {out_path.stat().st_size // 1024} КБ)")
     if args.png_dir:
         render_png(out_path, Path(args.png_dir).expanduser().resolve())
-    print("Просмотрите каждую страницу перед отправкой пользователю (SKILL.md, шаг 12, п. 8).")
+    print("Перед отправкой пользователю проверьте на каждой странице переносы и текст.")
     return 0
 
 
