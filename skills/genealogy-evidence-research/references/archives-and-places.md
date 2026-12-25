@@ -19,6 +19,8 @@ Retain the calendar used in the document. Convert only when the calendar and con
 | Ukraine and other successor states | Start with the record creator and the national or regional archive holding the relevant series. For Ukraine use the [State Archival Service](https://archives.gov.ua/) to locate the appropriate institution. Use finding aids to trace cross-border transfers. |
 | Military and migration research | Follow the record-creating service and affected jurisdictions. Start with appropriate military or administrative archive collections. For Soviet WWII records see [Память народа](https://pamyat-naroda.ru/). For Nazi persecution, forced labour and post-war displacement see [Arolsen Archives](https://arolsen-archives.org/en/search-explore/search-online-archive/). Verify the individual record and compare route, birth details and relatives. |
 
+For Belarus and the former Grand Duchy of Lithuania, see [Belarus and the GDL](belarus-gdl.md) for jurisdictions by period, estate and confession routes, fonds and databases.
+
 A catalog, index, image group and archival original can have different coverage and access. Check current availability and permissions before relying on any route. Source-specific authentication, present-day contacts and request fees come from the institution or authorized tool.
 
 ## Read a book or image group

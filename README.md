@@ -6,6 +6,7 @@ A portable Agent Skill for Codex and Claude Code. Research family branches, dist
 
 - A workflow for conflicting records, source independence, uncertain dates, unindexed scans and DNA leads.
 - Practical guides for GEDCOM, church and household registers, cemetery photos, archive requests, interviews and multi-session research.
+- A [research map for Belarus and the former Grand Duchy of Lithuania](skills/genealogy-evidence-research/references/belarus-gdl.md): jurisdictions by period, estate and confession routes, fonds, databases and a dated snapshot of archive request intake, plus guides for [name variants, dates and missing registers](skills/genealogy-evidence-research/references/names-dates-and-gaps.md) and [DNA leads](skills/genealogy-evidence-research/references/dna-leads.md), and request drafts.
 - [Žnivo MCP](skills/genealogy-evidence-research/references/zhnivo-mcp.md) setup with a runtime-provided key, and a [cemetery photo OCR workflow](skills/genealogy-evidence-research/references/cemetery-ocr.md) for inscriptions, multiple angles and spreadsheet verification.
 - [Archival OCR and proofreading](skills/genealogy-evidence-research/references/archival-ocr.md) for metrical books, household registers and mixed forms. Covers Kavun and Agrest when available, independent readings, scan verification and follow-up searches.
 - Case-register and report templates, plus local tools for auditing citations, checking GEDCOM, reviewing CSV imports and inspecting scan batches.
@@ -36,7 +37,7 @@ In Codex, invoke `$genealogy-evidence-research`. In Claude Code, invoke `/geneal
 
 ## По-русски
 
-Навык помогает проверять родство, читать метрические и похозяйственные книги, сверять фото памятников с таблицей и разбирать изменения GEDCOM. Он показывает источник каждого существенного утверждения, запоминает просмотренные диапазоны и продолжает поиск с последней проверенной точки.
+Навык помогает проверять родство, читать метрические и похозяйственные книги, сверять фото памятников с таблицей и разбирать изменения GEDCOM. Он показывает источник каждого существенного утверждения, запоминает просмотренные диапазоны и продолжает поиск с последней проверенной точки. Для Беларуси и ВКЛ в нём есть карта юрисдикций и архивов по периодам, порядок проверки ДНК-зацепок и черновики архивных запросов.
 
 > Сопоставь выписки из ПХК и фото памятников с моим деревом. Покажи, что подтверждено и где остались однофамильцы или конфликт дат. Приведи ссылки на записи.
 
@@ -59,5 +60,6 @@ The skill integrates and adapts these approaches:
 | [forrestchang · Karpathy Guidelines](https://github.com/forrestchang/andrej-karpathy-skills) | Explicit assumptions, simple workflows, narrow edits and verifiable outcomes. |
 | [Matt Pocock · Skills](https://github.com/mattpocock/skills) | Primary-source research, domain vocabulary, end-to-end verification, repeatable diagnosis, handoff and questionnaires. |
 | [Žnivo · Indexing metrical books with AI](https://zhnivo.com/be/guides/jak-indeksavac-metryki-z-dapamohaj-shi/) | Model selection, independent readings and checking names, places and dates on the original scan. |
+| [SemperInMotu · radavod-skill](https://github.com/SemperInMotu/radavod-skill) | Ideas for the Belarus and GDL route, estate and confession paths, name variants and missing registers, DNA-lead checks and request drafts. Rewritten and partly re-checked against the sources; the repository has no license, so none of its text is copied. |
 
 Code and instructions are distributed under [MIT](LICENSE). The copied materials from Denis Shiryaev retain their upstream notice. They include the case and report files under `assets/` and the scripts under `scripts/` other than the cemetery CSV checker.

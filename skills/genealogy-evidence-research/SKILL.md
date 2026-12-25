@@ -3,11 +3,14 @@ name: genealogy-evidence-research
 description: >-
   Research family history, verify kinship and distinguish namesakes using archival
   records, church registers, household books, cemetery inscriptions, GEDCOM and
-  authorized DNA match summaries. Resume searches and reconcile tree or spreadsheet
-  imports. Подходит для генеалогии, метрических книг, ПХК, кладбищ и сверки GEDCOM.
+  authorized DNA match summaries. Includes archive routes for Belarus and the former
+  Grand Duchy of Lithuania. Resume searches and reconcile tree or spreadsheet
+  imports. Not for tracking down living people or getting around access controls.
+  Подходит для генеалогии, в том числе корней из Беларуси и ВКЛ, метрических книг,
+  ПХК, кладбищ и сверки GEDCOM.
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Genealogy evidence research
@@ -16,7 +19,7 @@ Research people, events and family links with traceable sources. Reply in the us
 
 ## Work from a verifiable question
 
-1. **Set the scope.** Identify the unresolved link, the last reliable event and the evidence that would distinguish candidates. For an import, identify the input, target and expected changes. State assumptions that matter. Resolve routine choices from the materials and ask only for information you cannot obtain that would materially change the result.
+1. **Set the scope.** Identify the unresolved link, the last reliable event and the evidence that would distinguish candidates. For an import, identify the input, target and expected changes. State assumptions that matter. Resolve routine choices from the materials and ask only for information you cannot obtain that would materially change the result. Answer one narrow question, such as a village's parish, a shelfmark, a single reading or a surname variant, with its coverage limits and without the full workflow.
 2. **Resume the existing case.** Start with its saved tree version, relevant register entries, user corrections and search coverage. Load only the people, relationships and sources needed for the current question. Reuse an unchanged GEDCOM's saved index or case records. For a changed export, compare affected records and update that part of the case. Follow [Search and continuation](references/search-and-continuation.md#продолжение-по-сохранённому-дереву). If access needs the user, record the exact blocker and continue with available routes.
 3. **Follow the record.** Use indexes, trees, memories, OCR and shared DNA segments as leads. Compare with records closest to the event where possible. Record what you actually accessed and its locator. Count a scan, its index and a derivative tree as one chain unless the tree also cites independent evidence.
 4. **Evaluate identity and each link.** Compare dates, places, relatives and contradictions before merging. Preserve competing candidates and separate family branches while a connecting link is unresolved. Record the support and limitations of each parent, spouse or other relationship separately. Keep transcriptions, approximations and inferences traceable to their sources.
@@ -27,14 +30,19 @@ Research people, events and family links with traceable sources. Reply in the us
 
 - Identify people using distinguishing details. Names, places, patronymics, christening witnesses and DNA segments alone do not establish a specific parent-child link. A shared stone or household shows an association whose meaning depends on its wording and context.
 - Preserve unknowns. Keep approximate dates and competing readings. Negative results are bounded by the place, years, pages, search variants and access actually checked. Brief output must preserve these limits when material.
+- A 403, timeout, login wall or CAPTCHA means the source was not checked. Record it as blocked, never as not found.
+- Stop a line where the documents stop. Similar surnames, armorials, family stories and ethnicity estimates do not add generations.
 - Work in allowed tools and authorized sessions. Follow the source's access rules. Minimize information about living people and protect private source copies. External writes, messages, publication and paid requests require the corresponding authorization.
 
 ## Read the guide that fits
 
 | Task | Guide |
 | --- | --- |
-| Evaluate identity, status, kinship, conflicts or DNA leads | [Evidence and identity](references/evidence-and-identity.md) |
+| Evaluate identity, status, kinship or conflicts | [Evidence and identity](references/evidence-and-identity.md) |
 | Locate archives, identify historical places or read register scans | [Archives and historical places](references/archives-and-places.md) |
+| Search Belarus or the former Grand Duchy of Lithuania by period, estate and confession, with fonds, databases and request intake | [Belarus and the GDL](references/belarus-gdl.md) |
+| Build name variants, date register entries, trace a maiden name or work around missing registers | [Names, dates and gaps](references/names-dates-and-gaps.md) |
+| Turn DNA matches into archive checks | [DNA leads](references/dna-leads.md) |
 | Connect Žnivo MCP or search its person index, OCR collections, archive registry or nobility lists | [Žnivo MCP](references/zhnivo-mcp.md) |
 | Read or proofread handwritten, printed or mixed archival pages and turn readings into search leads | [Archival OCR and proofreading](references/archival-ocr.md) |
 | Reconcile or import parish, household register or cemetery records and update a sheet | [Imports and verification](references/imports-and-verification.md) |
